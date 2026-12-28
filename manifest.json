@@ -1,0 +1,9 @@
+{
+  "name": "АрхивФото < 250 КБ",
+  "short_name": "АрхивФото",
+  "description": "Сжатие фотографий из архивов ZIP, RAR, 7Z, TAR меньше 250 КБ",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#4f46e5"
+}

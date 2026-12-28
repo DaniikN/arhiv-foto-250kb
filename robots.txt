@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arhiv-foto-250kb.netlify.app/sitemap.xml
